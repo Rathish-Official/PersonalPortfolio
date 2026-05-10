@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rathish S — Software Developer Intern</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@300;400;600&family=Space+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="cur" id="cur"></div>
+    <div class="cur-r" id="crr"></div>
+    <canvas id="bgc"></canvas>
+    <div class="orbs">
+      <div class="orb o1"></div>
+      <div class="orb o2"></div>
+      <div class="orb o3"></div>
+    </div>
+    <div class="grid"></div>
+
+    <div class="mnav" id="mn">
+      <a href="#hero" onclick="cm()">Home</a>
+      <a href="#about" onclick="cm()">About</a>
+      <a href="#skills" onclick="cm()">Skills</a>
+      <a href="#projects" onclick="cm()">Projects</a>
+      <a href="#experience" onclick="cm()">Experience</a>
+      <a href="#contact" onclick="cm()">Contact</a>
+    </div>
+
+    <nav id="nav">
+      <a href="#hero" class="logo">Rathish S</a>
+      <ul class="nl">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hbg" onclick="tm()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="eyebrow" id="et"></div>
+
+      <div class="av-stage">
+        <div class="av-inner">
+          <!-- SLOT 0: Photo placeholder (replace inner with <img src="you.jpg">) -->
+          <div class="av-slot" id="s0">
+            <img
+              src="assets/Portfolio Image 1.png "
+              style="
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 50%;
+              "
+            />
+          </div>
+          <div class="av-slot off" id="s1">
+            <svg
+              viewBox="0 0 160 160"
+              width="160"
+              height="160"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <filter id="gf">
+                  <feGaussianBlur stdDeviation="3" result="b" />
+                  <feMerge>
+                    <feMergeNode in="b" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+                <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00f5ff" />
+                  <stop offset="100%" stop-color="#bf00ff" />
+                </linearGradient>
+              </defs>
+              <rect width="160" height="160" fill="#050d18" />
+              <g filter="url(#gf)">
+                <text
+                  x="80"
+                  y="72"
+                  text-anchor="middle"
+                  font-family="monospace"
+                  font-size="28"
+                  font-weight="900"
+                  fill="none"
+                  stroke="url(#lg1)"
+                  stroke-width="1.2"
+                  letter-spacing="1"
+                >
+                  Rathish
+                </text>
+                <text
+                  x="80"
+                  y="105"
+                  text-anchor="middle"
+                  font-family="monospace"
+                  font-size="28"
+                  font-weight="900"
+                  fill="none"
+                  stroke="#bf00ff"
+                  stroke-width="1.2"
+                  letter-spacing="4"
+                >
+                  S
+                </text>
+                <line
+                  x1="20"
+                  y1="115"
+                  x2="140"
+                  y2="115"
+                  stroke="#00f5ff"
+                  stroke-width=".6"
+                  opacity=".4"
+                />
+                <text
+                  x="80"
+                  y="132"
+                  text-anchor="middle"
+                  font-family="monospace"
+                  font-size="8"
+                  fill="#00f5ff"
+                  opacity=".6"
+                  letter-spacing="3"
+                >
+                  DEVELOPER
+                </text>
+                <circle cx="20" cy="72" r="2" fill="#00f5ff" opacity=".6" />
+                <circle cx="140" cy="72" r="2" fill="#bf00ff" opacity=".6" />
+                <circle cx="20" cy="105" r="2" fill="#00f5ff" opacity=".6" />
+                <circle cx="140" cy="105" r="2" fill="#bf00ff" opacity=".6" />
+              </g>
+              <rect
+                x="0"
+                y="0"
+                width="160"
+                height="2"
+                fill="#00f5ff"
+                opacity=".5"
+              >
+                <animateTransform
+                  attributeName="transform"
+                  type="translate"
+                  values="0,0;0,158;0,0"
+                  dur="2.5s"
+                  repeatCount="indefinite"
+                />
+              </rect>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="av-dots">
+        <div class="av-dot on" onclick="gs(0)"></div>
+        <div class="av-dot" onclick="gs(1)"></div>
+      </div>
+
+      <h1 class="hname" data-t="RATHISH S">RATHISH S</h1>
+      <p class="hrole">
+        Software Developer Intern &nbsp;·&nbsp;
+        <span class="hl">Psiog Digital</span>
+      </p>
+      <p class="hdesc">
+        Passionate about software development and building creative digital
+        solutions. Currently learning and growing at
+        <strong>Psiog Digital's Impact Program</strong>.
+      </p>
+      <div class="hcta">
+        <a href="#projects" class="bp">View My Work</a
+        ><a href="#contact" class="bs">Get In Touch</a
+        ><a href="assets/RESUME.pdf" download class="bs" target="_blank">Download Resume</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="sh rv">
+        <h2 class="st">About <span>Me</span></h2>
+        <div class="sl"></div>
+      </div>
+      <div class="ag">
+        <div class="rvl">
+          <div class="af">
+            <div class="sline"></div>
+            <div class="fc ftl"></div>
+            <div class="fc ftr"></div>
+            <div class="fc fbl"></div>
+            <div class="fc fbr"></div>
+            <div class="aib">
+              <!-- to add photo: replace div.aph with <img src="rathish.jpg" alt="Rathish S"> -->
+              <img src="assets/Portfolio image 2.png" alt="Rathish S" />
+            </div>
+          </div>
+        </div>
+        <div class="at rv">
+          <p>
+            I'm <strong>Rathish S</strong>, a software developer intern at
+            <strong>Psiog Digital</strong> under the
+            <strong>Impact Program</strong>. I enjoy building useful projects
+            and improving my skills through real-world development.
+          </p>
+          <p>
+            I’m interested in software development, problem solving, and
+            learning new technologies. I like turning ideas into practical
+            solutions and continuously improving my skills.
+          </p>
+          <p>
+            My goal is to keep growing as a developer, work on meaningful
+            projects, and build products that make an impact.
+          </p>
+          <div class="tags">
+            <span class="tag">Problem Solver</span
+            ><span class="tag">Fast Learner</span
+            ><span class="tag">Team Player</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="sh rv">
+        <h2 class="st">Tech <span>Stack</span></h2>
+        <div class="sl"></div>
+      </div>
+      <div class="sg">
+        <div class="sc2 rv">
+          <div class="si">🌐</div>
+          <div class="sname">HTML & CSS</div>
+          <div class="sdesc">
+            Semantic markup and expressive styling — from complex layouts to
+            smooth animations.
+          </div>
+          <div class="sbw">
+            <span class="sp">85%</span>
+            <div class="sb" style="width: 85%"></div>
+          </div>
+        </div>
+        <div class="sc2 rv">
+          <div class="si">⚡</div>
+          <div class="sname">JavaScript</div>
+          <div class="sdesc">
+            Dynamic, interactive experiences with modern ES6+. Logic is my
+            canvas.
+          </div>
+          <div class="sbw">
+            <span class="sp">50%</span>
+            <div class="sb" style="width: 50%"></div>
+          </div>
+        </div>
+
+        <div class="sc2 rv">
+          <div class="si">🗄️</div>
+          <div class="sname">SQL & Databases</div>
+          <div class="sdesc">
+            Designing schemas and writing queries that power every great
+            application.
+          </div>
+          <div class="sbw">
+            <span class="sp">75%</span>
+            <div class="sb" style="width: 75%"></div>
+          </div>
+        </div>
+        <div class="sc2 rv">
+          <div class="si">🔧</div>
+          <div class="sname">Git & Version Control</div>
+          <div class="sdesc">
+            Clean commit history, branching strategies, and collaborative
+            workflows.
+          </div>
+          <div class="sbw">
+            <span class="sp">75%</span>
+            <div class="sb" style="width: 75%"></div>
+          </div>
+        </div>
+        <div class="sc2 rv">
+          <div class="si">🚀</div>
+          <div class="sname">Object Oriented Programming</div>
+          <div class="sdesc">
+            Applying OOP concepts and logical thinking to solve complex
+            problems.
+          </div>
+          <div class="sbw">
+            <span class="sp">60%</span>
+            <div class="sb" style="width: 60%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="sh rv">
+        <h2 class="st">My <span>Projects</span></h2>
+        <div class="sl"></div>
+      </div>
+      <div class="pd">
+        <div class="pc rv">
+          <div class="pcorner"></div>
+
+          <div class="ptitle">Personal Portfolio Website</div>
+          <div class="pdesc">
+            A fully custom dark-futuristic single-page portfolio built from
+            scratch — featuring animated SVG avatars, glowing orb backgrounds,
+            custom cursor, scroll-reveal effects, and full responsiveness.
+          </div>
+          <div class="pstack">
+            <span class="stag">HTML5</span><span class="stag">CSS3</span
+            ><span class="stag">JavaScript</span>
+          </div>
+          <a href="#" class="plink">View Project →</a>
+        </div>
+        <div class="pc rv">
+          <div class="pcorner"></div>
+
+          <div class="ptitle">Split Wise Full Stack App</div>
+          <div class="pdesc">
+            A modern full stack expense-sharing application built using React,
+            Next.js, Tailwind CSS, Convex, and Gemini AI — featuring smart
+            expense management, responsive UI, real-time data handling, and
+            AI-powered assistance for an enhanced user experience.
+          </div>
+          <div class="pstack">
+            <span class="stag">React</span><span class="stag">Next.js</span
+            ><span class="stag">Tailwind CSS</span>
+            <span class="stag">Convex</span>
+          </div>
+          <a
+            href="https://github.com/Rathish-Official/splitwise-app"
+            class="plink"
+            target="_blank"
+            >View Project →</a
+          >
+        </div>
+        <div class="pc rv">
+          <div class="pcorner"></div>
+
+          <div class="ptitle">Streamly Social Platform</div>
+          <div class="pdesc">
+            A full stack social media and communication platform built using the
+            MERN stack — featuring real-time chat, video calling, user
+            interactions, responsive design, and seamless real-time
+            communication between users.
+          </div>
+          <div class="pstack">
+            <span class="stag">React</span><span class="stag">MongoDB</span
+            ><span class="stag">Node.js</span>
+            <span class="stag">Express.js</span>
+          </div>
+          <a
+            href="https://github.com/Rathish-Official/streamly "
+            class="plink"
+            target="_blank"
+            >View Project →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!--Education-->
+    <section id="education">
+      <div class="sh rv">
+        
+        <h2 class="st">My <span>Education</span></h2>
+        <div class="sl"></div>
+      </div>
+      <div class="tl">
+        <div class="ti rv">
+          <div class="td2"></div>
+          <div class="tdate">2022 — 2026</div>
+          <div class="trole">BE Electrical and Electronics Engineering</div>
+          <div class="tco">Kumaraguru College Of Technology</div>
+          <div class="tdesc">
+            Studied Electrical and Electronics Engineering while exploring
+            software development alongside my core domain out of genuine
+            interest in technology. This journey helped me develop both hardware
+            understanding and software problem-solving skills, shaping me into a
+            well-rounded engineer.
+          </div>
+        </div>
+        <div class="ti rv">
+          <div
+            class="td2"
+            style="border-color: var(--p); box-shadow: var(--gp)"
+          ></div>
+          <div class="tdate">2020 — 2022</div>
+          <div class="trole">Higher Secondary Education</div>
+          <div class="tco">
+            Venkatalakshmi Matriculation Higher Secondary School
+          </div>
+          <div class="tdesc">
+            Completed higher secondary with focus on Mathematics, Physics and
+            Computer Science. Built the foundation for a career in technology.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Hobbies-->
+    <section id="hobbies">
+      <div class="sh rv">
+        <h2 class="st">My <span>Hobbies</span></h2>
+        <div class="sl"></div>
+      </div>
+
+      <div class="sg">
+        <div class="sc2 rv">
+          <div class="si">🎬</div>
+          <div class="sname">Movies</div>
+          <div class="sdesc">
+            Enjoy watching movies across different genres for entertainment and
+            inspiration.
+          </div>
+        </div>
+
+        <div class="sc2 rv">
+          <div class="si">🏏</div>
+          <div class="sname">Cricket</div>
+          <div class="sdesc">
+            Passionate about cricket and enjoy both playing and following the
+            game.
+          </div>
+        </div>
+
+        <div class="sc2 rv">
+          <div class="si">🏸</div>
+          <div class="sname">Shuttle</div>
+          <div class="sdesc">
+            Playing shuttle to stay active, focused, and competitive.
+          </div>
+        </div>
+
+        <div class="sc2 rv">
+          <div class="si">🎯</div>
+          <div class="sname">Carrom</div>
+          <div class="sdesc">
+            Enjoy strategic and fun indoor games like carrom during free time.
+          </div>
+        </div>
+
+        <div class="sc2 rv">
+          <div class="si">🎵</div>
+          <div class="sname">Music</div>
+          <div class="sdesc">
+            Listening to music to relax, refresh, and stay productive while
+            working.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="sh rv">
+        <h2 class="st">Experience</h2>
+        <div class="sl"></div>
+      </div>
+      <div class="tl">
+        <div class="ti">
+          <div class="td2"></div>
+          <div class="tdate">Feb 2026 — Present</div>
+          <div class="trole">Software Development Intern</div>
+          <div class="tco">Psiog Digital · Impact Program</div>
+          <div class="tdesc">
+            Continuously learning new technologies in software development while
+            exploring modern frameworks, problem-solving approaches, and
+            real-world development practices through hands-on projects and
+            practical experience.
+          </div>
+          <span class="tbadge">⬤ Currently Active</span>
+        </div>
+        <div class="ti">
+          <div
+            class="td2"
+            style="border-color: var(--p); box-shadow: var(--gp)"
+          ></div>
+          <div class="tdate">Oct 2025 - Nov 2025</div>
+          <div class="trole">Software & Digital Marketing Intern</div>
+          <div class="tco">Brand M</div>
+          <div class="tdesc">
+            Gained hands-on experience in digital marketing, frontend
+            technologies, and explored different areas of the software domain
+            through practical learning and real-world exposure during the
+            internship period.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="ctg"></div>
+      <div class="cttitle rv">Let's Build<br />Something.</div>
+      <div class="ctsub rv">Open to collaborations &amp; opportunities</div>
+      <div class="ctl rv">
+        <a href="mailto:rathishofficial2004@gmail.com" class="ctlink"
+          ><span>✉</span> Email Me</a
+        >
+        <a
+          href="https://www.linkedin.com/in/rathish001?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          class="ctlink"
+          target="_blank"
+          ><span>💼</span> LinkedIn</a
+        >
+        <a
+          href="https://github.com/Rathish-Official"
+          class="ctlink"
+          target="_blank"
+          ><span>⚙</span> GitHub</a
+        >
+      </div>
+      <a href="mailto:rathish@email.com" class="ctemail rv"
+        >rathishofficial2004@gmail.com</a
+      >
+    </section>
+
+    <footer>
+      <div class="fc2">
+        © 2026 <span>Rathish S</span> — All rights reserved.
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+   
+  </body>
+</html>
